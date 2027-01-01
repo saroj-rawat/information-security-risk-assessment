@@ -40,12 +40,15 @@ Risk scores were classified as High, Medium or Low. Hypothetical residual risk s
 - Security Awareness Training
 - Regular Data Backups
 
+## Project Preview
+
 ## Project Files
 
 The repository includes:
 
 - Excel risk register and dashboard
 - Supporting risk assessment report
+- Risk assessment report  (PDF)
 
 ## Tools Used
 
