@@ -42,6 +42,13 @@ Risk scores were classified as High, Medium or Low. Hypothetical residual risk s
 
 ## Project Preview
 
+### Risk Register
+![Risk Register](risk-register-1.png)
+![Risk Register - Residual Risk](risk-register-2.png)
+
+### Risk Dashboard
+![Risk Dashboard](risk-dashboard.png)
+
 ## Project Files
 
 The repository includes:
